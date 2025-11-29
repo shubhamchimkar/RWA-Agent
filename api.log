@@ -1,0 +1,7 @@
+INFO:     Started server process [7730]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+Searching for USDC...
+Found exact match: USDC
+INFO:     127.0.0.1:44352 - "POST /chat HTTP/1.1" 200 OK

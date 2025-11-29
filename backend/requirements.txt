@@ -1,0 +1,12 @@
+apify-client
+langchain
+langchain-openai
+langchain-community
+openai
+tiktoken
+ipykernel
+notebook
+python-dotenv
+
+langchain-chroma
+pandas
